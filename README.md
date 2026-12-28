@@ -1,3 +1,6 @@
+<!-- Portfolio visual header: insert at top of README.md, above existing title. Keep existing content below. -->
+![BizFlow Backend](docs/assets/banner.svg)
+
 # BizFlow backend
 
 A REST API for a small business to keep track of its employees and the tasks assigned to them. It is written in Java 21 with Spring Boot 3.5 and stores its data in PostgreSQL through Spring Data JPA.
